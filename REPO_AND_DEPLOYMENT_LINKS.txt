@@ -3,20 +3,27 @@
 Author: Gajjala Shivani Reddy
 Email: shivanireddy0410@gmail.com
 
-GitHub Repository (LIVE Base Full-Stack Code):
-  https://github.com/GajjalaShivaniReddy/docker-fullstack-assignment
+GitHub Repository (LIVE — Dedicated `aws-deployment` Branch):
+  https://github.com/GajjalaShivaniReddy/docker-fullstack-assignment/tree/aws-deployment
+  (Base Docker assignment remains untouched on `main`: https://github.com/GajjalaShivaniReddy/docker-fullstack-assignment)
 
 Docker Hub Images (LIVE & READY FOR ECR):
   Backend:  https://hub.docker.com/r/shiva0410/docker-shivani-backend
   Frontend: https://hub.docker.com/r/shiva0410/docker-shivani-frontend
 
-Deployed AWS Application URLs (Update after signing in to AWS & running scripts):
+Deployed AWS Application URLs (Pending AWS Account Activation):
   Task 1 (Single EC2):       http://<SINGLE_EC2_PUBLIC_IP>  (or :3000)
   Task 2 (Separate EC2):     http://<FRONTEND_EC2_PUBLIC_IP> (backend private IP:5000)
   Task 3 (ECS Fargate/VPC):  http://<ECS_FRONTEND_TASK_PUBLIC_IP>:3000
 
-Note: AWS CLI is not installed on this machine and the AWS Console browser session
-is not signed in yet. Sign in to AWS Free Tier (https://aws.amazon.com/free),
-run the scripts under aws/task1-single-ec2, aws/task2-separate-ec2, and
-aws/task3-ecr-ecs-vpc, capture your AWS Console screenshots, and run
-aws/cleanup-cost-control.ps1 afterward to avoid charges.
+STATUS:
+- [DONE] Full-stack Express + Flask source code & Dockerfiles packaged
+- [DONE] Task 1 (Single EC2) user-data.sh & deploy-single-ec2.ps1 validated
+- [DONE] Task 2 (Separate EC2s) user-data scripts & deploy-separate-ec2.ps1 validated
+- [DONE] Task 3 (ECR + ECS Fargate + VPC) task definitions & deploy-ecs-fargate.ps1 validated
+- [DONE] Cost-control cleanup script (cleanup-cost-control.ps1) validated
+- [DONE] AWS CLI v2 (2.44.8) installed locally on this machine
+- [DONE] Pushed to GitHub (`aws-deployment` branch)
+- [PENDING] AWS account signup verification (signup.aws.amazon.com/billing/signup/incomplete)
+          must be completed before launching live EC2/ECR/ECS/VPC resources and adding
+          live AWS Console screenshots.
