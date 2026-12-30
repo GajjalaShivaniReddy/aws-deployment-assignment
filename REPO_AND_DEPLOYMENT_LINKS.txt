@@ -1,0 +1,22 @@
+=== AWS Deployment Assignment Links & Status (AWS_Shivani) ===
+
+Author: Gajjala Shivani Reddy
+Email: shivanireddy0410@gmail.com
+
+GitHub Repository (LIVE Base Full-Stack Code):
+  https://github.com/GajjalaShivaniReddy/docker-fullstack-assignment
+
+Docker Hub Images (LIVE & READY FOR ECR):
+  Backend:  https://hub.docker.com/r/shiva0410/docker-shivani-backend
+  Frontend: https://hub.docker.com/r/shiva0410/docker-shivani-frontend
+
+Deployed AWS Application URLs (Update after signing in to AWS & running scripts):
+  Task 1 (Single EC2):       http://<SINGLE_EC2_PUBLIC_IP>  (or :3000)
+  Task 2 (Separate EC2):     http://<FRONTEND_EC2_PUBLIC_IP> (backend private IP:5000)
+  Task 3 (ECS Fargate/VPC):  http://<ECS_FRONTEND_TASK_PUBLIC_IP>:3000
+
+Note: AWS CLI is not installed on this machine and the AWS Console browser session
+is not signed in yet. Sign in to AWS Free Tier (https://aws.amazon.com/free),
+run the scripts under aws/task1-single-ec2, aws/task2-separate-ec2, and
+aws/task3-ecr-ecs-vpc, capture your AWS Console screenshots, and run
+aws/cleanup-cost-control.ps1 afterward to avoid charges.
