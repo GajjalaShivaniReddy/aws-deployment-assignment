@@ -3,9 +3,12 @@
 Author: Gajjala Shivani Reddy
 Email: shivanireddy0410@gmail.com
 
-GitHub Repository (LIVE — Dedicated `aws-deployment` Branch):
-  https://github.com/GajjalaShivaniReddy/docker-fullstack-assignment/tree/aws-deployment
-  (Base Docker assignment remains untouched on `main`: https://github.com/GajjalaShivaniReddy/docker-fullstack-assignment)
+GitHub Repository (LIVE — Dedicated AWS Assignment Repo):
+  https://github.com/GajjalaShivaniReddy/aws-deployment-assignment
+  Branch: main
+
+Docker Assignment Repository (LIVE — Separate Repo):
+  https://github.com/GajjalaShivaniReddy/docker-fullstack-assignment
 
 Docker Hub Images (LIVE & READY FOR ECR):
   Backend:  https://hub.docker.com/r/shiva0410/docker-shivani-backend
@@ -22,8 +25,7 @@ STATUS:
 - [DONE] Task 2 (Separate EC2s) user-data scripts & deploy-separate-ec2.ps1 validated
 - [DONE] Task 3 (ECR + ECS Fargate + VPC) task definitions & deploy-ecs-fargate.ps1 validated
 - [DONE] Cost-control cleanup script (cleanup-cost-control.ps1) validated
-- [DONE] AWS CLI v2 (2.44.8) installed locally on this machine
-- [DONE] Pushed to GitHub (`aws-deployment` branch)
-- [PENDING] AWS account signup verification (signup.aws.amazon.com/billing/signup/incomplete)
-          must be completed before launching live EC2/ECR/ECS/VPC resources and adding
-          live AWS Console screenshots.
+- [DONE] AWS CLI v2 (2.44.8) installed locally
+- [DONE] Pushed to dedicated GitHub repository (main)
+- [PENDING] AWS account setup verification (signup.aws.amazon.com/billing/signup/incomplete)
+          must be completed to launch live EC2/ECR/ECS/VPC resources and add live AWS Console screenshots.
